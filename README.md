@@ -1,7 +1,7 @@
 # Time-Aware Agent Harness
 
 ### ⏱ A Reference Implementation of Time-Aware Agent Loops in Python
-*Companion repository for the Substack article [Stop After 10 Minutes](https://example.substack.com/p/stop-after-10-minutes) in the series "How Agents Understand Time".*
+*Companion repository for the Substack article [Stop After 10 Minutes](https://open.substack.com/pub/avanichaskar/p/the-agent-has-no-clock-architecting?r=4u5r9&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true) in the series "How Agents Understand Time".*
 
 ---
 
