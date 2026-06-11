@@ -16,7 +16,7 @@ This repository is a clean, dependency-light reference implementation of a **tim
 
 ## System Architecture
 
-![Time-Aware Agent Harness Architecture Diagram](/Users/avani/Desktop/ai-projects/time-aware-harness/harness_architecture.png)
+![Time-Aware Agent Harness Architecture Diagram](harness_architecture.png)
 
 The harness coordinates several components to build a time-aware execution context:
 
@@ -232,9 +232,3 @@ time-aware-harness/
     ├── test_intent_parser.py   # Unit tests for intent parser
     └── test_enforcement.py     # Unit tests for watchdog, shutdown, subagents
 ```
-
----
-
-## What's Next
-
-The next article in the series focuses on **Cross-Session Memory and State Recovery**. Check back here for updates when the next companion module and state reconstruction tools are released!
